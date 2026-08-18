@@ -51,20 +51,18 @@ PRODUCT_PACKAGES += \
     otapreopt_script
 
 # Audio
-$(call soong_config_set,android_hardware_audio,run_64bit,true)
-
 PRODUCT_PACKAGES += \
-    android.hardware.audio@7.0-impl:64 \
-    android.hardware.audio.effect@7.0-impl:64 \
+    android.hardware.audio@7.0-impl \
+    android.hardware.audio.effect@7.0-impl \
     android.hardware.audio.service \
-    android.hardware.soundtrigger@2.3-impl:64 \
+    android.hardware.soundtrigger@2.3-impl \
     vendor.qti.hardware.AGMIPC@1.0-service
 
 PRODUCT_PACKAGES += \
-    audio.bluetooth.default:64 \
+    audio.bluetooth.default \
     audio.primary.parrot \
-    audio.r_submix.default:64 \
-    audio.usb.default:64 \
+    audio.r_submix.default \
+    audio.usb.default \
     sound_trigger.primary.parrot
 
 PRODUCT_PACKAGES += \
@@ -106,7 +104,7 @@ PRODUCT_COPY_FILES += \
 
 # Bluetooth
 PRODUCT_PACKAGES += \
-    android.hardware.bluetooth.audio-impl:64
+    android.hardware.bluetooth.audio-impl
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.bluetooth.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth.xml \
@@ -157,14 +155,14 @@ PRODUCT_PACKAGES += \
 
 # GPS
 PRODUCT_PACKAGES += \
-    android.hardware.gnss@2.1-impl-qti:64 \
-    android.hardware.gnss-aidl-impl-qti:64 \
+    android.hardware.gnss@2.1-impl-qti \
+    android.hardware.gnss-aidl-impl-qti \
     android.hardware.gnss-aidl-service-qti
 
 PRODUCT_PACKAGES += \
-    libbatching:64 \
-    libgeofencing:64 \
-    libgnss:64
+    libbatching \
+    libgeofencing \
+    libgnss
 
 PRODUCT_PACKAGES += \
     apdr.conf \
@@ -408,7 +406,7 @@ PRODUCT_PACKAGES += \
     wpa_cli \
     hostapd \
     hostapd_cli \
-    libwifi-hal-qcom:64 \
+    libwifi-hal-qcom \
     wpa_supplicant \
     wpa_supplicant.conf
 
