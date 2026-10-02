@@ -143,7 +143,7 @@ on property:vendor.audio.usb_cctoggle=0
     write /sys/class/audio/audio_status 0
 
 on init && property:ro.boot.mode=charger
-    wait_for_prop vendor.all.modules.ready 1
+    wait_for_prop init.svc.vendor.modprobe stopped
     wait /sys/kernel/boot_adsp/boot
     write /sys/kernel/boot_adsp/boot 1
 
