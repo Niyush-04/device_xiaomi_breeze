@@ -128,6 +128,8 @@ blob_fixups: blob_fixups_user_type = {
             '44 50 55 38 33 30 2e 78 6d 6c', # DPU830.xml
             '44 50 55 38 5f 5f 2e 78 6d 6c', # DPU8__.xml
         ),
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .add_needed('libcamximageformatutils_shim.so'),
     'vendor/lib64/libgoodixhwfingerprint.so': blob_fixup()
         .replace_needed(
             'libvendor.goodix.hardware.biometrics.fingerprint@2.1.so',
