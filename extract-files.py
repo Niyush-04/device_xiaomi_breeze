@@ -96,6 +96,21 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed(
             'vendor.qti.hardware.display.config-V2-ndk_platform.so', 'vendor.qti.hardware.display.config-V2-ndk.so'
         ),
+    'vendor/etc/display/DPU8__.xml': blob_fixup()
+        .regex_replace('.*<Param62>.*\n', '') # max_fps, dropped
+        .regex_replace('Param63', 'Param70') # ddr4_default_total_bw
+        .regex_replace('Param64', 'Param71') # ddr4_camera_total_bw
+        .regex_replace('Param65', 'Param72') # ddr5_default_total_bw
+        .regex_replace('Param66', 'Param73'), # ddr5_camera_total_bw
+    'vendor/lib64/libdisplayqos.so': blob_fixup()
+        .sig_replace(
+            '68 00 b0 52', # 0x80030000 (parrot)
+            'a8 00 b0 52', # 0x80050000 (cape)
+        )
+        .sig_replace(
+            '44 50 55 38 33 30 2e 78 6d 6c', # DPU830.xml
+            '44 50 55 38 5f 5f 2e 78 6d 6c', # DPU8__.xml
+        ),
     'vendor/lib64/libgoodixhwfingerprint.so': blob_fixup()
         .replace_needed(
             'libvendor.goodix.hardware.biometrics.fingerprint@2.1.so',
