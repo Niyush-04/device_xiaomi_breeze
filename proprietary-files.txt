@@ -54,6 +54,7 @@ vendor/lib64/hw/com.dsi.ant@1.0-impl.so
 vendor/lib64/libcapiv2svacnnvendor.so
 vendor/lib64/libcapiv2svarnnvendor.so
 vendor/lib64/libcapiv2uvvendor.so
+vendor/lib64/liblistensoundmodel2vendor.so
 
 # Audio - from PDX257 ELBE-1.1.0-REL-260522-1202
 vendor/etc/models/acd/event.eai|9bf278d152e0c722ab9bcb11c19568c5ae3212c5
