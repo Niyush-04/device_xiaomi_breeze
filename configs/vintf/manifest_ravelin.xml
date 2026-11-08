@@ -397,6 +397,11 @@
         </interface>
         <fqname>@1.0::ISoter/default</fqname>
     </hal>
+    <hal format="aidl">
+        <name>android.hardware.audio.core</name>
+        <version>4</version>
+        <fqname>IModule/bluetooth</fqname>
+    </hal>
     <hal format="hidl">
         <name>vendor.qti.hardware.wifi.wifilearner</name>
         <transport>hwbinder</transport>
