@@ -146,7 +146,6 @@ vendor/lib64/libcom.qti.chinodeutils.so
 vendor/lib64/libcom.xiaomi.metadatautils.so
 vendor/lib64/libcom.xiaomi.pluginutils.so
 vendor/lib64/libdisplayconfig.qti.so
-vendor/lib64/libgralloc.qti.so
 vendor/lib64/libhdr10plus.so
 vendor/lib64/libhme.so
 vendor/lib64/libipebpsstriping.so
